@@ -19,3 +19,9 @@ Copy `gm-toolkit-fast-load` into `Data/modules/` and enable it in the world (Fou
 
 ## Tests
 `node --test tests/logic.test.mjs`
+
+## Foundry installation
+
+Install through Foundry using this Manifest URL:
+
+https://github.com/woopseg/gm-toolkit-fast-load/releases/download/v0.1.0/module.json
