@@ -1,0 +1,37 @@
+{
+    "id":  "gm-toolkit-fast-load",
+    "title":  "GM Toolkit Fast Load (WFRP4e)",
+    "description":  "Stops WFRP4e GM Toolkit from loading every item of every compendium on each client at startup just to build its skill list. Uses the compendium index instead: faster world load, fewer console warnings.",
+    "version":  "0.1.0",
+    "compatibility":  {
+                          "minimum":  "13",
+                          "verified":  "14"
+                      },
+    "authors":  [
+                    {
+                        "name":  "GM Toolkit Fast Load"
+                    }
+                ],
+    "esmodules":  [
+                      "scripts/main.mjs"
+                  ],
+    "languages":  [
+                      {
+                          "lang":  "en",
+                          "name":  "English",
+                          "path":  "lang/en.json"
+                      }
+                  ],
+    "relationships":  {
+                          "recommends":  [
+                                             {
+                                                 "id":  "wfrp4e-gm-toolkit",
+                                                 "type":  "module"
+                                             }
+                                         ]
+                      },
+    "url":  "https://github.com/woopseg/gm-toolkit-fast-load",
+    "manifest":  "https://github.com/woopseg/gm-toolkit-fast-load/releases/latest/download/module.json",
+    "download":  "https://github.com/woopseg/gm-toolkit-fast-load/releases/download/v0.1.0/module.zip",
+    "bugs":  "https://github.com/woopseg/gm-toolkit-fast-load/issues"
+}

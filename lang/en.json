@@ -1,0 +1,6 @@
+{
+  "GMTFL.enabled.name": "Use compendium index for the GM Toolkit skill list",
+  "GMTFL.enabled.hint": "GM Toolkit builds its skill list at startup by loading every item of every Item compendium. With this on, only the compendium index is read. Turn off if the Group Test skill list looks wrong.",
+  "GMTFL.debug.name": "Log to console",
+  "GMTFL.debug.hint": "Prints each compendium that was read from the index."
+}
